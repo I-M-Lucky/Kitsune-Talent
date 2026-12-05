@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function si() { return request.auth != null; }
+    function own(u) { return si() && request.auth.uid == u; }
+    function owner() { return si() && request.auth.token.email == 'theoneandonlymenace9650@gmail.com' && request.auth.token.email_verified == true; }
+    function staff() { return si() && exists(/databases/$(db)/documents/staff/$(request.auth.uid)); }
+    match /jobs/{i} { allow read: if true; allow write: if owner() || staff(); }
+    match /moderation/{i} { allow read: if true; allow write: if owner() || staff(); }
+    match /userposts/{u} { allow read: if true; allow write: if own(u); }
+    match /comments/{u} { allow read: if true; allow write: if own(u); }
+    match /likes/{u} { allow read: if true; allow write: if own(u); }
+    match /profiles/{u} { allow read: if true; allow write: if own(u); }
+    match /staff/{i} { allow read: if si(); allow write: if owner(); }
+    match /conns/{u} { allow read: if si(); allow write: if own(u); }
+    match /chats/{u} { allow read: if si(); allow write: if own(u); }
+    match /users/{u} { allow read: if si(); allow write: if own(u); }
+    match /events/{u} { allow read: if own(u) || owner(); allow write: if own(u); }
+  }
+}
