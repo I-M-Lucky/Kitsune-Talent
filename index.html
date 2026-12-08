@@ -39,7 +39,7 @@
   <link rel="preload" href="./assets/fonts/SM.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="./assets/logo.png" as="image">
   <script
-    type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsune-talent.vercel.app/#org","name":"Kitsune Talent","url":"https://kitsune-talent.vercel.app/","logo":{"@type":"ImageObject","url":"https://kitsune-talent.vercel.app/assets/logo-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://kitsune-talent.vercel.app/#website","url":"https://kitsune-talent.vercel.app/","name":"Kitsune Talent","description":"Kitsune Talent is a careers platform for job seekers and HR teams: open roles, hiring stories and AI-written job descriptions.","inLanguage":"en","publisher":{"@id":"https://kitsune-talent.vercel.app/#org"}},{"@type":"WebPage","@id":"https://kitsune-talent.vercel.app/#webpage","url":"https://kitsune-talent.vercel.app/","name":"Kitsune Talent | Jobs, Careers & Hiring Platform","description":"Kitsune Talent is a careers platform for job seekers and HR teams: open roles, hiring stories and AI-written job descriptions.","inLanguage":"en","isPartOf":{"@id":"https://kitsune-talent.vercel.app/#website"},"about":{"@id":"https://kitsune-talent.vercel.app/#org"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kitsune-talent.vercel.app/assets/og-image.png","width":1200,"height":630}}]}</script>
+    type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsune-talent.vercel.app/#org","name":"Kitsune Talent","url":"https://kitsune-talent.vercel.app/","logo":{"@type":"ImageObject","url":"https://kitsune-talent.vercel.app/assets/logo-512.png","width":512,"height":512},"sameAs":["https://github.com/I-M-Lucky/I-M-Lucky"],"alternateName":"Kitsune"},{"@type":"WebSite","@id":"https://kitsune-talent.vercel.app/#website","url":"https://kitsune-talent.vercel.app/","name":"Kitsune Talent","description":"Kitsune Talent is a careers platform for job seekers and HR teams: open roles, hiring stories and AI-written job descriptions.","inLanguage":"en","publisher":{"@id":"https://kitsune-talent.vercel.app/#org"},"alternateName":"Kitsune Talent"},{"@type":"WebPage","@id":"https://kitsune-talent.vercel.app/#webpage","url":"https://kitsune-talent.vercel.app/","name":"Kitsune Talent | Jobs, Careers & Hiring Platform","description":"Kitsune Talent is a careers platform for job seekers and HR teams: open roles, hiring stories and AI-written job descriptions.","inLanguage":"en","isPartOf":{"@id":"https://kitsune-talent.vercel.app/#website"},"about":{"@id":"https://kitsune-talent.vercel.app/#org"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kitsune-talent.vercel.app/assets/og-image.png","width":1200,"height":630}}]}</script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer crossorigin="anonymous"
     referrerpolicy="no-referrer"></script>
   <style>
@@ -1411,6 +1411,25 @@
       margin-top: 30px
     }
 
+    #ft .fl {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      border-top: 1px solid var(--l);
+      padding-top: 14px;
+      margin-top: 22px
+    }
+
+    #ft a {
+      color: var(--m);
+      text-decoration: none
+    }
+
+    #ft a:hover {
+      color: var(--r);
+      text-decoration: underline
+    }
+
     #ft .fn {
       border-top: 1px solid var(--l);
       padding-top: 14px;
@@ -1439,6 +1458,7 @@
       <p><strong>Kitsune Talent</strong></p>
       <p>Kitsune Talent is a careers and employer-branding platform for job seekers and HR teams. Please enable
         JavaScript to browse open roles and posts.</p>
+      <p><a href="/about">About</a> · <a href="/for-job-seekers">For job seekers</a> · <a href="/for-hr-teams">For HR teams</a> · <a href="/faq">FAQ</a> · <a href="https://github.com/I-M-Lucky/I-M-Lucky">GitHub</a></p>
     </div>
   </noscript>
   <div id="br" onclick="go('home')"><img class="lg" src="./assets/logo.png" alt="Kitsune Talent logo" width="256"
@@ -1446,7 +1466,14 @@
   <div id="tr"></div>
   <nav id="nav"></nav>
   <div id="lf"></div>
-  <main id="app"></main>
+  <main id="app">
+    <section aria-label="About Kitsune Talent">
+      <h2>Kitsune Talent: jobs, careers and hiring stories</h2>
+      <p>Kitsune Talent is a careers platform where job seekers browse open roles and HR teams publish jobs and hiring stories.
+        Learn more <a href="/about">about Kitsune Talent</a>, see how it works <a href="/for-job-seekers">for job seekers</a> and
+        <a href="/for-hr-teams">for HR teams</a>, or read the <a href="/faq">FAQ</a>.</p>
+    </section>
+  </main>
   <footer id="ft">
     <div class="fg">
       <section>
@@ -1472,7 +1499,10 @@
         </ul>
       </section>
     </div>
-    <p class="fn">Accounts for candidates and HR teams are opening soon. &copy; 2026 Kitsune Talent.</p>
+    <div class="fl" role="navigation" aria-label="Footer">
+      <a href="/about">About</a><a href="/for-job-seekers">For job seekers</a><a href="/for-hr-teams">For HR teams</a><a href="/faq">FAQ</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://github.com/I-M-Lucky/I-M-Lucky" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+    <p class="fn">Accounts for candidates and HR teams are opening soon. &copy; 2026 Kitsune Talent. Built by <a href="https://github.com/I-M-Lucky/I-M-Lucky" target="_blank" rel="noopener noreferrer">I-M-Lucky</a>.</p>
   </footer>
   <div id="cr"></div>
   <div id="cm"></div>

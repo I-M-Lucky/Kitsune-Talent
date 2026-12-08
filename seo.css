@@ -1,0 +1,31 @@
+/* static info pages for Kitsune Talent */
+@font-face{font-family:SM;src:url(/assets/fonts/SM.ttf) format("truetype");font-display:swap}
+:root{--p:#f6f3ec;--p2:#fffdf8;--k:#16120f;--r:#c2364c;--m:#6b645c;--l:rgba(22,18,15,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--p);color:var(--k);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--r)}
+.w{max-width:860px;margin:0 auto;padding:0 20px}
+header.s{border-bottom:1px solid var(--l);background:var(--p2)}
+header.s .w{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;padding-top:12px;padding-bottom:12px}
+.b{display:flex;align-items:center;gap:10px;color:var(--k);text-decoration:none;font-family:SM,system-ui,sans-serif;font-size:22px;letter-spacing:.04em}
+.b img{width:38px;height:38px}
+nav.s a{color:var(--m);text-decoration:none;margin-left:16px;font-size:15px}
+nav.s a:hover,nav.s a[aria-current=page]{color:var(--r)}
+main{padding:36px 0 56px}
+.cr{font-size:14px;color:var(--m);margin-bottom:16px}.cr a{color:var(--m)}
+h1{font-family:SM,system-ui,sans-serif;font-size:clamp(30px,5vw,44px);line-height:1.2;font-weight:400;margin-bottom:14px}
+h2{font-size:22px;margin:30px 0 8px}
+h3{font-size:17px;margin:18px 0 4px}
+p,ul,ol{margin-bottom:14px;color:#2d2722}
+ul,ol{padding-left:22px}li{margin-bottom:6px}
+.lead{font-size:19px}
+.cta{display:inline-block;background:var(--k);color:var(--p2);text-decoration:none;padding:11px 22px;border-radius:8px;font-weight:600;margin:6px 8px 6px 0}
+.cta.a{background:var(--r)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.c{background:var(--p2);border:1px solid var(--l);border-radius:12px;padding:16px 18px}
+.c h3{margin-top:0}
+.n{border-left:4px solid var(--r);background:var(--p2);padding:12px 16px;border-radius:6px}
+details{background:var(--p2);border:1px solid var(--l);border-radius:10px;padding:13px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0}
+footer.s{border-top:1px solid var(--l);padding:26px 0 40px;color:var(--m);font-size:14px;text-align:center}
+footer.s a{color:var(--m);margin:0 9px;text-decoration:none}footer.s a:hover{color:var(--r);text-decoration:underline}

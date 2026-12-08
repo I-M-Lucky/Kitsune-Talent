@@ -30,6 +30,16 @@ kitsune-talent-project/
 - Favicon set, Apple touch icon, web manifest, branded 404 page (set to `noindex`).
 - Visitors arriving from a search engine skip the login panel and go straight to the site (Google penalises full-screen pop-ups over content).
 
+
+## 3b. "Discovered - currently not indexed" fix (Dec 2026)
+That status means Google knows the URL (from the sitemap) but has not crawled it yet. It is common for new sites with one thin, JavaScript-only page. Changes made:
+- 6 new static pages with their own title, description and canonical: `/about`, `/for-job-seekers`, `/for-hr-teams`, `/faq`, `/privacy`, `/terms` (files `about.html` etc., styled by `seo.css`, routed by `rewrites` in `vercel.json`).
+- Real `<a href>` links between all pages (header, footer, home page intro, noscript). Before, navigation was JS buttons that crawlers cannot follow.
+- Crawlable text inside the empty `<main id="app">` on the home page.
+- `sitemap.xml` now lists all 7 URLs; the Google verification file is untouched.
+- Footer on every page now links to https://github.com/I-M-Lucky/I-M-Lucky, which is also in the Organization `sameAs` data.
+- Static pages must not use a `<nav>` element inside `index.html`'s footer: the app's CSS styles every `<nav>` as the top bar.
+
 ## 4. robots.txt: left out on purpose
 You asked earlier that `/robots.txt` not be exposed. Search engines crawl a site fine without one, and the sitemap is submitted in Search Console. If you ever want it, create `deploy/robots.txt` containing only:
 ```
