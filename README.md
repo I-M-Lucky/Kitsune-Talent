@@ -1,4 +1,4 @@
-# Kitsune Talent: deploy package for https://kitsune-talent.vercel.app
+# Kitsune Talent: deploy package for https://kitsune-talents.vercel.app
 
 ```
 kitsune-talent-project/
@@ -11,13 +11,13 @@ kitsune-talent-project/
 1. Put the contents of `deploy/` at the root of your GitHub repo (or set Vercel's **Root Directory** to `deploy`).
 2. Vercel project settings: Framework Preset = **Other**, Build Command = empty, Output Directory = empty.
 3. Push. Vercel serves `index.html`, the assets and applies the security headers in `vercel.json`.
-4. Open https://kitsune-talent.vercel.app/google3510a5436b4f08f0.html. It must show exactly:
+4. Open https://kitsune-talents.vercel.app/google3510a5436b4f08f0.html. It must show exactly:
    `google-site-verification: google3510a5436b4f08f0.html`
 
 ## 2. Get found on Google
 1. **Search Console** > your property > **Verify** (the verification file is already in `deploy/`; keep it there forever).
 2. **Sitemaps** > add `sitemap.xml` > Submit.
-3. **URL Inspection** > paste `https://kitsune-talent.vercel.app/` > **Request indexing**.
+3. **URL Inspection** > paste `https://kitsune-talents.vercel.app/` > **Request indexing**.
 4. Bing: Bing Webmaster Tools > *Import from Google Search Console*.
 5. Indexing usually takes days to a few weeks. Search your brand name first ("Kitsune Talent"); generic searches like "jobs" take real content and time.
 
@@ -46,7 +46,7 @@ You asked earlier that `/robots.txt` not be exposed. Search engines crawl a site
 User-agent: *
 Allow: /
 
-Sitemap: https://kitsune-talent.vercel.app/sitemap.xml
+Sitemap: https://kitsune-talents.vercel.app/sitemap.xml
 ```
 It reveals nothing because the site has no hidden server paths.
 
@@ -63,7 +63,7 @@ The Claude-hosted preview gets its database, sign-in, AI, file uploads and downl
 4. Backlinks: link to it from your portfolio, LinkedIn and social profiles.
 
 ## 7. If you change the domain
-Search and replace `kitsune-talent.vercel.app` in: `index.html` (canonical, og:url, og:image, twitter:image, JSON-LD), `sitemap.xml`. Re-add the site in Search Console.
+Domain history: kitsune-talent.vercel.app → kitsune-talents.vercel.app. Search and replace `kitsune-talent.vercel.app` in: `index.html` (canonical, og:url, og:image, twitter:image, JSON-LD), `sitemap.xml`, `robots.txt`, and the other .html pages. Re-add the site in Search Console, and add the new domain under Firebase > Authentication > Settings > Authorized domains.
 
 ## 8. Security headers (vercel.json)
 HSTS, nosniff, frame denial, referrer policy, permissions policy and a Content-Security-Policy. When you add Supabase or an API, extend `connect-src` in the CSP (e.g. `connect-src 'self' https://YOUR-PROJECT.supabase.co`) or the browser will block the requests.

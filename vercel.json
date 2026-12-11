@@ -86,5 +86,42 @@
       "source": "/_blob/:id",
       "destination": "/api/file?id=:id"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/for-job-seekers.html",
+      "destination": "/for-job-seekers",
+      "permanent": true
+    },
+    {
+      "source": "/for-hr-teams.html",
+      "destination": "/for-hr-teams",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms",
+      "permanent": true
+    }
   ]
 }
